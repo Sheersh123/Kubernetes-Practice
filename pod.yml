@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: httpd
+spec:
+  containers:
+    - name: reverse-proxy-container
+      image: httpd:alpine
+      ports:
+        - containerPort: 80
+
